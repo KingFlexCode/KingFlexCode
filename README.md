@@ -17,7 +17,12 @@ One of my earlier projects was a [student dashboard](https://github.com/KingFlex
 
 I keep the school’s internal code private. I’m happy to walk through the design decisions and tradeoffs behind these projects.
 
+[See the dashboard screenshots](./projects/dashboard.md) · [How I count lesson credits](./projects/credits.md)
+
 ## Tools I use
+
+![JavaScript](https://img.shields.io/badge/JavaScript-745700?style=flat-square&logo=javascript&logoColor=white) ![React](https://img.shields.io/badge/React-086683?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-242936?style=flat-square&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-286342?style=flat-square&logo=nodedotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-345b87?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-17634c?style=flat-square&logo=supabase&logoColor=white) ![Git](https://img.shields.io/badge/Git-963f30?style=flat-square&logo=git&logoColor=white)
+
 
 | Area | Technologies |
 | --- | --- |
@@ -26,4 +31,16 @@ I keep the school’s internal code private. I’m happy to walk through the des
 | Testing and delivery | Playwright, Node.js test runner, Git, GitHub Actions, Netlify |
 | Integrations and automation | Stripe, Google Apps Script, Google Sheets, EmailJS |
 
+## Let’s connect
+
 I’m interested in full-stack development and business systems roles where I can work directly with the people who use what I build. I speak English and Spanish.
+
+[![Ask a public project question](https://img.shields.io/badge/Ask%20a%20public%20project%20question-55409a?style=flat-square&logo=github&logoColor=white)](https://github.com/KingFlexCode/KingFlexCode/issues/new) [![Browse my code](https://img.shields.io/badge/Browse%20my%20code-14567c?style=flat-square&logo=github&logoColor=white)](https://github.com/KingFlexCode?tab=repositories)
+
+<sub>Questions here are public. Please keep student and contact details private.</sub>
+
+### GitHub activity · December 2026
+
+[![4,691 contributions in the previous year](https://img.shields.io/badge/4%2C691%20contributions%20in%20the%20previous%20year-14567c?style=flat-square&logo=github&logoColor=white)](https://github.com/KingFlexCode?tab=overview&from=2026-12-01&to=2026-12-31) [![12 public repositories](https://img.shields.io/badge/12%20public%20repositories-55409a?style=flat-square)](https://github.com/KingFlexCode?tab=repositories&type=public)
+
+<sub>Snapshot taken December 15, 2026.</sub>
