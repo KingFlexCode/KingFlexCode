@@ -35,7 +35,7 @@ I keep the school’s internal code private. I’m happy to walk through the des
 
 I’m interested in full-stack development and business systems roles where I can work directly with the people who use what I build. I speak English and Spanish.
 
-[![Ask a public project question](https://img.shields.io/badge/Ask%20a%20public%20project%20question-55409a?style=flat-square&logo=github&logoColor=white)](https://github.com/KingFlexCode/KingFlexCode/issues/new) [![Browse my code](https://img.shields.io/badge/Browse%20my%20code-14567c?style=flat-square&logo=github&logoColor=white)](https://github.com/KingFlexCode?tab=repositories)
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/estanler-aleman-8935baab/) [![Ask a public project question](https://img.shields.io/badge/Ask%20a%20public%20project%20question-55409a?style=flat-square&logo=github&logoColor=white)](https://github.com/KingFlexCode/KingFlexCode/issues/new) [![Browse my code](https://img.shields.io/badge/Browse%20my%20code-14567c?style=flat-square&logo=github&logoColor=white)](https://github.com/KingFlexCode?tab=repositories)
 
 <sub>Questions here are public. Please keep student and contact details private.</sub>
 
