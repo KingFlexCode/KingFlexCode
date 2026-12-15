@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 230" width="1000" height="230" role="img" aria-labelledby="title">
+<title id="title">Estanler Aleman | Full-Stack Developer · Healthcare IT</title>
+<defs>
+ <linearGradient id="night"><stop stop-color="#091321"/><stop offset="1" stop-color="#1c103f"/></linearGradient>
+ <linearGradient id="ink"><stop stop-color="#3aeaff"/><stop offset=".55" stop-color="#638aff"/><stop offset="1" stop-color="#c176ff"/></linearGradient>
+</defs>
+<rect width="1000" height="230" rx="18" fill="url(#night)"/>
+<g fill="none" stroke="url(#ink)" stroke-width="2" opacity=".48">
+ <path d="M580 0l71 71h58l27 27M636 0l50 50h50l26 26M600 230l50-50h66l30-30M668 230l32-32h40l30-30M1000 36h-51l-40 40M1000 68h-42l-30 30M1000 177h-50l-27-27M1000 205h-56l-37-37"/>
+</g>
+<g fill="none" stroke="url(#ink)" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M781 145l-23-68 45 34 29-57 29 57 45-34-23 68Z M789 164h86"/>
+</g>
+<g font-family="DejaVu Sans, sans-serif">
+ <text x="49" y="55" fill="#61e7ff" font-size="19" font-weight="bold" letter-spacing="5">KINGFLEXCODE</text>
+ <text x="45" y="127" fill="#fafbff" font-size="59" font-weight="bold">Estanler Aleman</text>
+ <text x="49" y="179" fill="#cbd7f7" font-size="28">Full-Stack Developer · Healthcare IT</text>
+</g>
+</svg>
