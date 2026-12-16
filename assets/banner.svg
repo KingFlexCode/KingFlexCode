@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 230" width="1000" height="230" role="img" aria-labelledby="title">
-<title id="title">Estanler Aleman | Full-Stack Developer · Healthcare IT</title>
+<title id="title">Estanler Aleman | IT Support · Networking · Full-Stack Development</title>
 <defs>
  <linearGradient id="night"><stop stop-color="#091321"/><stop offset="1" stop-color="#1c103f"/></linearGradient>
  <linearGradient id="ink"><stop stop-color="#3aeaff"/><stop offset=".55" stop-color="#638aff"/><stop offset="1" stop-color="#c176ff"/></linearGradient>
@@ -14,6 +14,6 @@
 <g font-family="DejaVu Sans, sans-serif">
  <text x="49" y="55" fill="#61e7ff" font-size="19" font-weight="bold" letter-spacing="5">KINGFLEXCODE</text>
  <text x="45" y="127" fill="#fafbff" font-size="59" font-weight="bold">Estanler Aleman</text>
- <text x="49" y="179" fill="#cbd7f7" font-size="28">Full-Stack Developer · Healthcare IT</text>
+ <text x="49" y="179" fill="#cbd7f7" font-size="24">IT Support · Networking · Full-Stack Development</text>
 </g>
 </svg>
