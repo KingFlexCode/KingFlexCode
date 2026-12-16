@@ -8,6 +8,10 @@ I grew up in the Bronx and manage operations and IT support at Avian Driving Sch
 
 One of my earlier projects was a [student dashboard](https://github.com/KingFlexCode/Driving-lessons-online-scheduler) where students could check their lesson dates, times, and pickup locations. These days I’m building the tools that help the office manage what happens before and after each lesson.
 
+## Hardware and networking
+
+I’m looking to bring my hands-on IT experience to a **Data Center Technician** role. I build PCs, diagnose boot failures, replace components, and install switches and Ethernet cabling. When an office loses connectivity, I check whether the problem affects one workstation or the whole site and document what I’ve ruled out before escalating.
+
 ## What I’m building at Avian
 
 - **Student Record Card** brings purchases, lesson history, and remaining credits together. I’ve worked on importing records from older systems and tracing a balance back to the original purchase.
@@ -40,7 +44,7 @@ I keep the school’s internal code private. I’m happy to walk through the des
 
 ## Let’s connect
 
-I’m interested in IT support, data center operations, and full-stack development roles where I can work directly with the people who use what I build. I speak English and Spanish.
+I’m open to data center technician, IT support, and full-stack development opportunities. I speak English and Spanish.
 
 [![Connect on LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/estanler-aleman-8935baab/) [![Ask a public project question](https://img.shields.io/badge/Ask%20a%20public%20project%20question-55409a?style=flat-square&logo=github&logoColor=white)](https://github.com/KingFlexCode/KingFlexCode/issues/new) [![Browse my code](https://img.shields.io/badge/Browse%20my%20code-14567c?style=flat-square&logo=github&logoColor=white)](https://github.com/KingFlexCode?tab=repositories)
 
